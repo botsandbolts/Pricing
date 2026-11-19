@@ -5,7 +5,7 @@
   "coicop18": "CP07112",
   "unit": "I25",
   "reference": "Second-hand motor cars, national HICP 2025=100",
-  "generated_at": "2026-11-10T06:55:40.377577+00:00",
+  "generated_at": "2026-11-19T08:34:09.329280+00:00",
   "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr",
   "countries": {
     "DE": {
@@ -333,10 +333,14 @@
         {
           "month": "2026-09",
           "index": 103.18
+        },
+        {
+          "month": "2026-10",
+          "index": 102.87
         }
       ],
       "first_month": "2020-01",
-      "last_month": "2026-09",
+      "last_month": "2026-10",
       "source_query": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?lang=EN&freq=M&unit=I25&coicop18=CP07112&geo=DE&sinceTimePeriod=2020-01"
     },
     "FR": {
@@ -664,10 +668,14 @@
         {
           "month": "2026-09",
           "index": 100.15
+        },
+        {
+          "month": "2026-10",
+          "index": 100.17
         }
       ],
       "first_month": "2020-01",
-      "last_month": "2026-09",
+      "last_month": "2026-10",
       "source_query": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?lang=EN&freq=M&unit=I25&coicop18=CP07112&geo=FR&sinceTimePeriod=2020-01"
     },
     "NL": {
@@ -995,10 +1003,14 @@
         {
           "month": "2026-09",
           "index": 101.15
+        },
+        {
+          "month": "2026-10",
+          "index": 100.99
         }
       ],
       "first_month": "2020-01",
-      "last_month": "2026-09",
+      "last_month": "2026-10",
       "source_query": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?lang=EN&freq=M&unit=I25&coicop18=CP07112&geo=NL&sinceTimePeriod=2020-01"
     },
     "BE": {
@@ -1326,10 +1338,14 @@
         {
           "month": "2026-09",
           "index": 101.71
+        },
+        {
+          "month": "2026-10",
+          "index": 101.35
         }
       ],
       "first_month": "2020-01",
-      "last_month": "2026-09",
+      "last_month": "2026-10",
       "source_query": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?lang=EN&freq=M&unit=I25&coicop18=CP07112&geo=BE&sinceTimePeriod=2020-01"
     },
     "AT": {
@@ -1657,10 +1673,14 @@
         {
           "month": "2026-09",
           "index": 98.59
+        },
+        {
+          "month": "2026-10",
+          "index": 97.9
         }
       ],
       "first_month": "2020-01",
-      "last_month": "2026-09",
+      "last_month": "2026-10",
       "source_query": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?lang=EN&freq=M&unit=I25&coicop18=CP07112&geo=AT&sinceTimePeriod=2020-01"
     },
     "ES": {
@@ -1988,10 +2008,14 @@
         {
           "month": "2026-09",
           "index": 106.38
+        },
+        {
+          "month": "2026-10",
+          "index": 106.78
         }
       ],
       "first_month": "2020-01",
-      "last_month": "2026-09",
+      "last_month": "2026-10",
       "source_query": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?lang=EN&freq=M&unit=I25&coicop18=CP07112&geo=ES&sinceTimePeriod=2020-01"
     },
     "IT": {
@@ -2319,10 +2343,14 @@
         {
           "month": "2026-09",
           "index": 97.2
+        },
+        {
+          "month": "2026-10",
+          "index": 97.1
         }
       ],
       "first_month": "2020-01",
-      "last_month": "2026-09",
+      "last_month": "2026-10",
       "source_query": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?lang=EN&freq=M&unit=I25&coicop18=CP07112&geo=IT&sinceTimePeriod=2020-01"
     },
     "PL": {
@@ -2650,10 +2678,14 @@
         {
           "month": "2026-09",
           "index": 88.1
+        },
+        {
+          "month": "2026-10",
+          "index": 86.81
         }
       ],
       "first_month": "2020-01",
-      "last_month": "2026-09",
+      "last_month": "2026-10",
       "source_query": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?lang=EN&freq=M&unit=I25&coicop18=CP07112&geo=PL&sinceTimePeriod=2020-01"
     }
   },
